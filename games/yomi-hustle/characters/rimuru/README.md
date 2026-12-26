@@ -173,3 +173,13 @@ Balance guardrails
 - Art style: minimalist YOMI-readable or detailed anime pixel?
 - Private mod for friends first, or Workshop release as the goal?
 - Ranga: cameo taunt/super, or skip entirely?
+
+## Mobility identity (Thomas, 2026-12-25 — LOCKED: launcher only after successful dodge)
+
+Drop dedicated anti-air/launcher normals; make him MORE MOBILE instead:
+evade + spot dodge as core identity. Signature: opponent attacks close,
+he shrinks to slime form to dodge under/through it, and during that
+dodge animation he may choose a launching uppercut (slime reforming
+upward) — a counter-launcher branch off the dodge, not a standalone
+launcher. Fits forecast mindgames: opponent must predict dodge-only,
+dodge-into-launcher, or bait-and-grab the dodge.

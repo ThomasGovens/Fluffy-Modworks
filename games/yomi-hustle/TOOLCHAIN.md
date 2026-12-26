@@ -30,3 +30,28 @@ Confirmed 2026-12-25: **YOMI and Aseprite are both Steam installs** on Thomas's 
   Use a real shortcut (arrow overlay), not a copy.
 - Programs folder is inside OneDrive (sync pending during setup);
   move out if file locks/slowness appear.
+- 2026-12-25: Part 2 base character DONE. Template generated with
+  YH Mod Assistant as `res://slime_demon_lord/` (characters/Slime Demon
+  Lord/ with ActionUIData, projectiles, sounds, sprites, states, .gd,
+  .tscn; CharacterSelect.gd + modmain.gd). Exported zip placed in
+  `yomi-godot/mods/`; character selectable in-game from the editor run.
+- Lesson: AssetLib YH Mod Assistant v2.1.0 has a native `YHMA Lib.dll`
+  that fails Error 126 here; template generation works but Export dies
+  (`Export.gd:93` NativeScript null). Use **v2.1.3** from GitHub
+  releases instead — no DLLs, export is pure GDScript. Manual install:
+  replace `addons/YHMA` in the decompiled project.
+- Lesson: decompiled `lib/gdzip/` is empty (native DLLs are not in the
+  .pck). Copying `gdzip.dll` from the install root still Error 126s in
+  the editor run, but `gdunzip.gd` has a pure-GDScript fallback — the
+  debugger pausing on the recoverable error is the only blocker.
+  Continue (F7) past it; consider disabling break-on-error for this
+  project.
+
+- 2026-12-25: CharacterSelect.gd got stray text typed at line 1
+  ("This is Demon Slimes.") before saving/exporting; parse error meant
+  the character never registered in the real Steam game while the older
+  editor zip still showed the button. Fixed line 1, rebuilt zip, copied
+  to both editor mods and Steam install mods
+  (D:\SteamLibrary\steamapps\common\YourOnlyMoveIsHUSTLE\mods).
+  Lesson: check script files for stray typing before export; game mod
+  log at AppData\Roaming\YourOnlyMoveIsHUSTLE\logs\mod_load.log.
