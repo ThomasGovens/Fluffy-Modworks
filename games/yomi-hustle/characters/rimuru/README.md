@@ -91,7 +91,7 @@ That gives both forms constant screen time without building two full
 characters. Full stance-swap is a v2 question, not a v1 promise.
 
 Core loop:
-1. **Predator** (grab) and **Absorb** (projectile eat) gain **Analysis** stacks (max 3).
+1. **Predator** (grab) and **Absorb** (projectile eat) gain **Analysis** stacks (cap 7 to start; supersedes earlier max-3 concept).
 2. Spending Analysis lets **Great Sage** enhance the next special:
    faster startup, extra hit, trap version, or auto-aimed follow-up.
 3. Opponent must predict: bait the absorb, grab the counter stance,

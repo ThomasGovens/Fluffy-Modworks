@@ -43,7 +43,7 @@ Newest first. A proposal becomes a decision only when Thomas locks it here.
   Black Flame zone, Absorb); Raphael counter KEPT but reworked
   (Thomas): auto-defense trigger on incoming hit, special costing
   1 meter, pushback only — distinct from active dodge-launcher;
-  Analysis: BOTH enhance-next-special AND scaling levels, cap 5 or 7
+  Analysis: BOTH enhance-next-special AND scaling levels, cap 7 to start (tune to 5 if too easy to fill)
   (stacks easy to earn, multiple sources); supers Hell Flare /
   Megiddo / Beelzebuth ladder, build L1 first; Predator = command
   throw, raw free, combo-cancel costs 1 meter; burst slime explosion,
