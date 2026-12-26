@@ -20,7 +20,8 @@ Private operations live outside it and are never committed here.
   Predator/Absorb → Analysis → Great Sage loop.
 - Next milestone: YOMI Part 1 setup on Thomas's PC (GodotSteam 3.5.1 +
   GDSDecomp, decompile, backup, template character selectable in-game).
-- Repo: ThomasGovens/Fluffy-Modworks (public). Seed pending.
+- Repo: ThomasGovens/Fluffy-Modworks (public), seeded 2026-12-25.
+  Private intake/business side stays local for now.
 
 ## Map
 - `_config/` — universal guardrails
