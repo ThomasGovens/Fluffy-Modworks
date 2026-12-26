@@ -1,0 +1,14 @@
+# Never commit the game itself or study references
+*.pck
+*.dll
+*.so
+decompiled/
+*-backup/
+references/*
+!references/.gitkeep
+# Build outputs
+exports/
+*.zip
+# OS/editor noise
+.DS_Store
+Thumbs.db
